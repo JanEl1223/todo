@@ -1,4 +1,4 @@
-# proj
+# todolist
 Members:
 Eljohn Jakosalem   |   Aljen Nacis   |   Niño Anthony Espartero   |   Darren Keith Calumpang   |   Rhonevie Frejoles
 
