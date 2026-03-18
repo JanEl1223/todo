@@ -1,0 +1,8 @@
+{
+  "name": "todo-app",
+  "version": "1.0.0",
+  "description": "To-Do List application with Neon PostgreSQL on Netlify",
+  "dependencies": {
+    "@neondatabase/serverless": "^0.10.4"
+  }
+}
